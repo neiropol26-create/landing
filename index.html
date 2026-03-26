@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Субсидиарная ответственность без границ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Progress bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation dots -->
+  <nav class="nav-dots" id="navDots" aria-label="Навигация по разделам"></nav>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 1 — HERO
+  ═══════════════════════════════════════════ -->
+  <section class="section section--hero" id="s1" data-index="0">
+    <div class="section__bg">
+      <img src="images/hero.jpg" alt="" class="section__bg-img" loading="eager" />
+      <div class="section__overlay section__overlay--dark"></div>
+    </div>
+    <div class="section__content hero-content">
+      <div class="hero-eyebrow reveal-up">Чек-лист · Трансграничное банкротство</div>
+      <h1 class="hero-title reveal-up delay-1">
+        Субсидиарная<br />
+        <em>ответственность</em><br />
+        без границ
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        Как защитить активы или наказать<br />иностранного бенефициара
+      </p>
+      <div class="hero-divider reveal-up delay-3"></div>
+      <p class="hero-desc reveal-up delay-4">
+        Иностранный паспорт и офшорная структура больше не гарантируют иммунитет от долгов российского предприятия. Дорожная карта действий — от аудита до реального результата.
+      </p>
+      <button class="btn-scroll reveal-up delay-5" onclick="scrollToSection(1)" aria-label="Листать вниз">
+        <span class="btn-scroll__label">Читать далее</span>
+        <span class="btn-scroll__arrow">↓</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 2 — КОМУ НУЖЕН
+  ═══════════════════════════════════════════ -->
+  <section class="section section--who" id="s2" data-index="1">
+    <div class="section__bg">
+      <img src="images/globe.jpg" alt="" class="section__bg-img" loading="lazy" />
+      <div class="section__overlay section__overlay--medium"></div>
+    </div>
+    <div class="section__content">
+      <div class="tag reveal-up">Аудитория</div>
+      <h2 class="section-title reveal-up delay-1">Кому необходим<br /><em>этот чек-лист?</em></h2>
+      <div class="cards-stack">
+        <div class="card reveal-up delay-2">
+          <div class="card__number">01</div>
+          <div class="card__body">
+            <h3 class="card__title">Иностранные инвесторы и бенефициары</h3>
+            <p class="card__text">Чьи российские компании находятся в предбанкротном состоянии или уже в процедуре банкротства.</p>
+          </div>
+        </div>
+        <div class="card reveal-up delay-3">
+          <div class="card__number">02</div>
+          <div class="card__body">
+            <h3 class="card__title">Кредиторы в РФ</h3>
+            <p class="card__text">Столкнувшиеся с выводом активов за рубеж и «номинальным» управлением из-за границы.</p>
+          </div>
+        </div>
+        <div class="card reveal-up delay-4">
+          <div class="card__number">03</div>
+          <div class="card__body">
+            <h3 class="card__title">Арбитражные управляющие</h3>
+            <p class="card__text">Работающие с трансграничными кейсами и нуждающиеся в системном подходе.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 3 — ТРЕК 1: ЗАЩИТА
+  ═══════════════════════════════════════════ -->
+  <section class="section section--shield" id="s3" data-index="2">
+    <div class="section__bg">
+      <img src="images/shield.jpg" alt="" class="section__bg-img" loading="lazy" />
+      <div class="section__overlay section__overlay--dark"></div>
+    </div>
+    <div class="section__content">
+      <div class="track-badge track-badge--blue reveal-up">Трек № 1</div>
+      <h2 class="section-title reveal-up delay-1">Защита<br /><em>иностранного<br />бенефициара</em></h2>
+      <p class="section-lead reveal-up delay-2">Задача: разорвать связь между крахом компании и личными активами владельца.</p>
+
+      <div class="steps">
+        <div class="step reveal-up delay-2">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <div class="step__body">
+            <h3 class="step__title">Аудит «Фактического контроля»</h3>
+            <ul class="step__list">
+              <li>Проверка разграничения полномочий директора (РФ) и акционера (иностранец) в реестрах и протоколах</li>
+              <li>Анализ переписки: исключить прямые указания «сверху» по операционным сделкам</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="step reveal-up delay-3">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div class="step__body">
+            <h3 class="step__title">Business Judgment Rule</h3>
+            <ul class="step__list">
+              <li>Досье на каждую крупную сделку: почему она была выгодна на момент совершения?</li>
+              <li>Отчёты о влиянии санкций, нарушении логистики и валютных ограничений как истинных причинах банкротства</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="step reveal-up delay-4">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          </div>
+          <div class="step__body">
+            <h3 class="step__title">Юридическая «Крепость»</h3>
+            <ul class="step__list">
+              <li>Апостилировать и перевести корпоративные документы, подтверждающие реальность иностранных офисов</li>
+              <li>Обеспечить физическое присутствие юриста в российском суде — «молчание» трактуется как признание вины</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="expert-tip reveal-up delay-5">
+        <div class="expert-tip__icon">💡</div>
+        <div class="expert-tip__body">
+          <strong>Совет эксперта</strong>
+          <p>Главная ошибка — игнорировать процесс в России, считая, что «до Кипра/Дубая не дотянутся». Современные механизмы REJ позволяют обратить взыскание на активы в большинстве дружественных и нейтральных юрисдикций.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 4 — ТРЕК 2: АТАКА
+  ═══════════════════════════════════════════ -->
+  <section class="section section--attack" id="s4" data-index="3">
+    <div class="section__bg">
+      <img src="images/attack.jpg" alt="" class="section__bg-img" loading="lazy" />
+      <div class="section__overlay section__overlay--dark"></div>
+    </div>
+    <div class="section__content">
+      <div class="track-badge track-badge--gold reveal-up">Трек № 2</div>
+      <h2 class="section-title reveal-up delay-1">Привлечение<br /><em>иностранца<br />к ответственности</em></h2>
+      <p class="section-lead reveal-up delay-2">Задача: пробить корпоративную вуаль и найти ликвидное имущество за рубежом.</p>
+
+      <div class="steps">
+        <div class="step reveal-up delay-2">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <div class="step__body">
+            <h3 class="step__title">Asset Tracing — Розыск активов</h3>
+            <ul class="step__list">
+              <li>Глобальный поиск через детективные агентства и открытые реестры: КИК, недвижимость, яхты</li>
+              <li>Доказательство связи «номинала» в офшоре с конкретным бенефициаром</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="step reveal-up delay-3">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+          </div>
+          <div class="step__body">
+            <h3 class="step__title">Процессуальное нападение</h3>
+            <ul class="step__list">
+              <li>Арест активов иностранца <strong>до</strong> инициирования субсидиарного процесса — в том числе через <em>Mareva Injunction</em></li>
+              <li>Параллельная подача заявлений: в РФ и в стране ответчика</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="step reveal-up delay-4">
+          <div class="step__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="step__body">
+            <h3 class="step__title">Исполнение решения (Enforcement)</h3>
+            <ul class="step__list">
+              <li>Признание решения российского суда в юрисдикции нахождения активов — через двусторонние договоры или принцип взаимности</li>
+              <li>Инициирование личного банкротства иностранца для доступа к его глобальным счетам</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 5 — СЛОЖНОСТИ
+  ═══════════════════════════════════════════ -->
+  <section class="section section--challenges" id="s5" data-index="4">
+    <div class="section__bg">
+      <img src="images/challenges.jpg" alt="" class="section__bg-img" loading="lazy" />
+      <div class="section__overlay section__overlay--heavy"></div>
+    </div>
+    <div class="section__content">
+      <div class="tag reveal-up">Challenge Log</div>
+      <h2 class="section-title reveal-up delay-1">Основные<br /><em>сложности</em></h2>
+
+      <div class="challenges-grid">
+        <div class="challenge-col reveal-up delay-2">
+          <div class="challenge-col__header challenge-col__header--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="challenge-col__icon"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            При защите иностранца
+          </div>
+          <div class="challenge-item reveal-up delay-3">
+            <div class="challenge-item__title">Презумпция виновности</div>
+            <p>Суды часто видят в иностранном владельце «кошелёк», обязанный покрыть все убытки.</p>
+          </div>
+          <div class="challenge-item reveal-up delay-4">
+            <div class="challenge-item__title">Санкционный фон</div>
+            <p>Предвзятое отношение к «недружественным» резидентам в российских судах.</p>
+          </div>
+          <div class="challenge-item reveal-up delay-5">
+            <div class="challenge-item__title">Сжатые сроки</div>
+            <p>Необходимость быстро собирать доказательства из разных юрисдикций одновременно.</p>
+          </div>
+        </div>
+
+        <div class="challenge-col reveal-up delay-3">
+          <div class="challenge-col__header challenge-col__header--gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="challenge-col__icon"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            При атаке на иностранца
+          </div>
+          <div class="challenge-item reveal-up delay-4">
+            <div class="challenge-item__title">Скрытое владение</div>
+            <p>Сложность доказательства связи между российским ООО и конечным бенефициаром через цепочку трастов.</p>
+          </div>
+          <div class="challenge-item reveal-up delay-5">
+            <div class="challenge-item__title">Дороговизна исполнения</div>
+            <p>Высокие расходы на иностранных юристов и пошлины при легализации решения за рубежом.</p>
+          </div>
+          <div class="challenge-item reveal-up delay-6">
+            <div class="challenge-item__title">Вывод активов</div>
+            <p>Риск того, что к моменту получения решения активы будут переписаны на родственников.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 6 — ПОЧЕМУ ПРОФЕССИОНАЛ
+  ═══════════════════════════════════════════ -->
+  <section class="section section--value" id="s6" data-index="5">
+    <div class="section__bg">
+      <img src="images/globe.jpg" alt="" class="section__bg-img" loading="lazy" />
+      <div class="section__overlay section__overlay--heavy"></div>
+    </div>
+    <div class="section__content">
+      <div class="tag reveal-up">Ценность</div>
+      <h2 class="section-title reveal-up delay-1">Почему профессиональный<br />подход — это<br /><em>выгода, а не расход?</em></h2>
+
+      <p class="section-lead reveal-up delay-2">Попытка решить вопрос «своими силами» через штатного юриста без специфики трансграничного банкротства обычно ведёт к:</p>
+
+      <div class="value-risks reveal-up delay-3">
+        <div class="value-risk">
+          <div class="value-risk__num">1</div>
+          <div>
+            <strong>Потеря времени</strong>
+            <p>Пока вы собираете справки, оппонент накладывает аресты на ваши счета в ОАЭ или Европе.</p>
+          </div>
+        </div>
+        <div class="value-risk">
+          <div class="value-risk__num">2</div>
+          <div>
+            <strong>Неисполнимые решения</strong>
+            <p>Вы тратите миллионы на суды в РФ, но получаете бумагу, которую нельзя предъявить к взысканию за границей.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="value-result reveal-up delay-4">
+        <div class="value-result__line"></div>
+        <p>Моя методика превращает юридический хаос в чёткий алгоритм, где каждый шаг направлен на конкретный финансовый результат: либо <strong>полное снятие претензий</strong>, либо <strong>реальное поступление денег на счёт</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 7 — CTA
+  ═══════════════════════════════════════════ -->
+  <section class="section section--cta" id="s7" data-index="6">
+    <div class="section__bg">
+      <img src="images/cta.jpg" alt="" class="section__bg-img" loading="lazy" />
+      <div class="section__overlay section__overlay--dark"></div>
+    </div>
+    <div class="section__content cta-content">
+      <div class="cta-ornament reveal-up">✦</div>
+      <h2 class="cta-title reveal-up delay-1">Готовы обсудить<br /><em>вашу стратегию?</em></h2>
+      <p class="cta-text reveal-up delay-2">
+        Если у вас есть риск привлечения к ответственности или, наоборот, вы не знаете, как «достать» должника за границей — давайте разберём ваш кейс на консультации.
+      </p>
+      <div class="cta-divider reveal-up delay-3"></div>
+      <a href="#" class="cta-btn reveal-up delay-4">
+        <span>Записаться на консультацию</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+      <p class="cta-note reveal-up delay-5">Telegram · WhatsApp · E-mail</p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
